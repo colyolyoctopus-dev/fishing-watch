@@ -26,7 +26,7 @@ Fishing Watch is a free, portable Windows app that listens for the World of Warc
 
 ## Get started
 
-1. Download **Fishing-Watch-Windows-x64.zip**, extract it, and open **FishingWatch.exe**. The ZIP includes the Windows runtime. No installer is needed.
+1. Download **Fishing-Watch-v1.2.0-Windows-x64.zip**, extract it, and open **FishingListener.exe**. Install the [.NET 10 Desktop Runtime for Windows x64](https://dotnet.microsoft.com/download/dotnet/10.0) if it is missing.
 2. Click **Add audio clips** and load a short recording of the bite sound. The app accepts OGG, WAV, and MP3. The ZIP contains no game audio. For WoW Forever, see the [FishBite sound playlist](https://www.wowhead.com/forever/sound=3355/fishbite) for the four bite variants.
 3. Open WoW, select **World of Warcraft only** under **Playback device**, and click **Start listening**. Game-only capture requires Windows build 20348 or later. If that option is unavailable, select the speakers or headset playing the game.
 4. Fish normally with hotkey mode off. Watch the audio level, best match, and detection count to see whether the app is hearing and recognizing the bite.
