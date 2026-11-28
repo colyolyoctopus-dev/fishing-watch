@@ -1,5 +1,15 @@
 # Fishing Watch
 
+**[☕ Support Fishing Watch on Ko-fi](https://ko-fi.com/darksiderdev)** · Optional tips. Fishing Watch is free.
+
+## Features
+
+- Detect bobber splashes using OGG, WAV, or MP3 reference clips.
+- Capture WoW audio separately on supported Windows versions, or choose a playback device.
+- Toggle a bite chime and monitor audio level, match scores, and detections.
+- Tune match sensitivity or learn a splash from game-only capture.
+- Optionally use a Better Fishing binding for reel-in and recast with configurable timing.
+
 Fishing Watch is a free, portable Windows app that listens for the World of Warcraft bobber splash. It was built for WoW Forever and can listen to the game separately from music, videos, and voice chat on supported Windows versions.
 
 **[Download Fishing Watch for Windows x64](https://github.com/colyolyoctopus-dev/fishing-watch/releases/latest)**
