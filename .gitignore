@@ -1,0 +1,10 @@
+bin/
+obj/
+publish/
+*.user
+*.pdb
+settings.json
+portable
+clips/
+match-scores.log
+*.ogg
